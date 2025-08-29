@@ -1,0 +1,73 @@
+/* Add your styles here */
+body{color: purple;}
+h1 { font-family: "Arial Black", sans-serif; }
+
+#go {
+	background-color:#C95F85;
+  border-radius: 10px;
+}
+
+#java {
+  text-align: center;
+	background-color:#CBE79C;
+  border-radius: 10px;
+}
+/*selectores de clases */
+.titulo {
+  color: purple;
+   text-align: center;
+  justify-content: center; 
+  align-items: center;
+
+}
+#cplusplus{
+	background-color:#A2B9E5;
+  border-radius: 10px;
+}
+/*selectores de clases */
+.cpp{
+  color: black;
+}
+#javascript {
+	background-color:#A2B9E5;
+  color: blue; /* PROPIEDAD COLOR */
+  border-radius: 10px;
+}
+
+#swift {
+	background-color:#CBE79C;
+  text-align: center;
+  border-radius: 10px;
+}
+
+#typescript{
+  gap:10 px;
+	background-color:#C95F85;
+  border-radius: 10px;
+}
+
+/* SELECTORES DE AGRUPACIÓN */
+.grid-container1, .grid-container2, .grid-container3 {
+    border-radius: 10px;
+    padding: 10px;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+/*este contenedor contiene el encabezado*/
+.grid-container1 {
+  display: grid;
+  grid-template-columns: 30% 70%;
+}
+/*/este container contiene los lenguajes principales de los resultados de la encuesta*/
+.grid-container2 {
+  gap: 10px;
+  display: grid;
+  grid-template-columns: 30% 33% 33%;
+}
+/*Este container es la descripcion de la pagina*/
+.grid-container3 {
+  border: 2px solid blue;
+  border-radius: 10px;
+  grid-template-columns: 100%;
+  background-color: #F9E9DA;
+}
